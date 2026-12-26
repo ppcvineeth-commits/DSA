@@ -1,2 +1,4 @@
 for i in range(1,10):
-    print("*", end='')
+    for i in range(i,3):
+        print("&", end='')
+    print("\n")
